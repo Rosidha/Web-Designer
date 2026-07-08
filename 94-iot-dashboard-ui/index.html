@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>IoT Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>🌐 IoT Dashboard</h1>
+
+<p>Smart Home Monitoring System</p>
+
+</header>
+
+<div class="dashboard">
+
+<div class="card">
+<h2>🌡️ Temperature</h2>
+<h1>26°C</h1>
+<p>Living Room</p>
+</div>
+
+<div class="card">
+<h2>💧 Humidity</h2>
+<h1>58%</h1>
+<p>Normal Level</p>
+</div>
+
+<div class="card">
+<h2>⚡ Energy Usage</h2>
+<h1>2.8 kWh</h1>
+
+<div class="progress">
+<div class="fill"></div>
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>💡 Smart Light</h2>
+
+<label class="switch">
+
+<input type="checkbox" id="light">
+
+<span class="slider"></span>
+
+</label>
+
+<p id="lightStatus">OFF</p>
+
+</div>
+
+<div class="card">
+
+<h2>🔒 Door Lock</h2>
+
+<button id="doorBtn">Unlock</button>
+
+<p id="doorStatus">Locked</p>
+
+</div>
+
+<div class="card">
+
+<h2>📷 Security Camera</h2>
+
+<p class="online">● Online</p>
+
+<button id="cameraBtn">
+View Camera
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,185 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#eef5ff;
+color:#333;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#2563eb;
+color:white;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+header button{
+padding:10px 25px;
+border:none;
+background:white;
+color:#2563eb;
+border-radius:25px;
+cursor:pointer;
+font-weight:600;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:40px auto;
+}
+
+.container h1{
+text-align:center;
+margin-bottom:35px;
+color:#2563eb;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-bottom:40px;
+}
+
+.card{
+padding:30px;
+color:white;
+border-radius:18px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.blue{
+background:#2563eb;
+}
+
+.green{
+background:#16a34a;
+}
+
+.orange{
+background:#f59e0b;
+}
+
+.red{
+background:#ef4444;
+}
+
+.progress-section{
+margin:50px 0;
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+
+.progress-section h2{
+margin-bottom:25px;
+color:#2563eb;
+}
+
+.progress-box p{
+margin:15px 0 8px;
+font-weight:600;
+}
+
+.progress{
+width:100%;
+height:20px;
+background:#ddd;
+border-radius:20px;
+overflow:hidden;
+}
+
+.fill{
+height:100%;
+border-radius:20px;
+}
+
+.fill1{
+width:90%;
+background:#2563eb;
+}
+
+.fill2{
+width:75%;
+background:#16a34a;
+}
+
+.fill3{
+width:95%;
+background:#f59e0b;
+}
+
+.traffic{
+margin-top:50px;
+}
+
+.traffic h2{
+margin-bottom:20px;
+color:#2563eb;
+}
+
+table{
+width:100%;
+background:white;
+border-collapse:collapse;
+box-shadow:0 8px 20px rgba(0,0,0,.1);
+}
+
+th{
+background:#2563eb;
+color:white;
+padding:15px;
+}
+
+td{
+padding:15px;
+text-align:center;
+border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+background:#f4f8ff;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+gap:15px;
+}
+
+table{
+display:block;
+overflow-x:auto;
+}
+
+}

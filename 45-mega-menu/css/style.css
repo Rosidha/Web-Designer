@@ -1,0 +1,182 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#dbeafe,#eff6ff,#bfdbfe);
+}
+
+header{
+background:#2563eb;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+position:relative;
+}
+
+.logo{
+color:white;
+font-size:30px;
+font-weight:bold;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+position:relative;
+margin-left:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+font-size:17px;
+}
+
+nav ul li a:hover{
+color:#ffd43b;
+}
+
+/* Mega Menu */
+
+.mega-menu{
+position:absolute;
+left:-250px;
+top:45px;
+width:900px;
+background:white;
+display:none;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+padding:30px;
+border-radius:15px;
+box-shadow:0 15px 30px rgba(0,0,0,.15);
+z-index:100;
+}
+
+.mega:hover .mega-menu{
+display:grid;
+}
+
+.column h3{
+color:#2563eb;
+margin-bottom:15px;
+}
+
+.column a{
+display:block;
+color:#444;
+text-decoration:none;
+margin:10px 0;
+}
+
+.column a:hover{
+color:#2563eb;
+}
+
+.featured{
+text-align:center;
+}
+
+.featured img{
+width:100%;
+border-radius:12px;
+margin-bottom:15px;
+}
+
+.featured p{
+margin:15px 0;
+color:#666;
+}
+
+.featured button{
+padding:12px 25px;
+border:none;
+background:#2563eb;
+color:white;
+border-radius:25px;
+cursor:pointer;
+}
+
+.featured button:hover{
+background:#0b3d91;
+}
+
+.hero{
+height:85vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:55px;
+color:#2563eb;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+color:#444;
+margin-bottom:35px;
+}
+
+.hero button{
+padding:15px 35px;
+border:none;
+background:#2563eb;
+color:white;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+transition:.3s;
+}
+
+.hero button:hover{
+background:#0b3d91;
+transform:translateY(-4px);
+}
+
+@media(max-width:992px){
+
+header{
+flex-direction:column;
+}
+
+nav ul{
+flex-direction:column;
+align-items:center;
+}
+
+nav ul li{
+margin:15px 0;
+}
+
+.mega-menu{
+position:static;
+width:100%;
+display:none;
+grid-template-columns:1fr;
+margin-top:15px;
+}
+
+.mega:hover .mega-menu{
+display:grid;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+}

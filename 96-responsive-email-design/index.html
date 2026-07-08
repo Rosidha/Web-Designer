@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Email Template</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#eef2ff;
+padding:30px;
+}
+
+.email{
+max-width:650px;
+margin:auto;
+background:#fff;
+border-radius:16px;
+overflow:hidden;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.hero{
+background:linear-gradient(135deg,#2563eb,#7c3aed);
+color:#fff;
+text-align:center;
+padding:50px 30px;
+}
+
+.hero h1{
+font-size:34px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.content{
+padding:35px;
+text-align:center;
+}
+
+.content h2{
+color:#1e293b;
+margin-bottom:15px;
+}
+
+.content p{
+color:#64748b;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.button{
+display:inline-block;
+padding:14px 32px;
+background:#2563eb;
+color:#fff;
+text-decoration:none;
+border-radius:8px;
+font-weight:600;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+padding:30px;
+}
+
+.card{
+background:#f8fafc;
+padding:20px;
+border-radius:12px;
+text-align:center;
+}
+
+.card h3{
+margin:15px 0;
+color:#2563eb;
+}
+
+.card p{
+color:#555;
+font-size:14px;
+}
+
+.footer{
+background:#1e293b;
+color:#cbd5e1;
+text-align:center;
+padding:25px;
+}
+
+.footer a{
+color:#38bdf8;
+text-decoration:none;
+}
+
+@media(max-width:600px){
+
+.hero h1{
+font-size:28px;
+}
+
+.content{
+padding:20px;
+}
+
+.features{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="email">
+
+<div class="hero">
+
+<h1>Welcome to BrightTech</h1>
+
+<p>Thank you for joining our community!</p>
+
+</div>
+
+<div class="content">
+
+<h2>Let's Build Something Amazing 🚀</h2>
+
+<p>
+Explore our latest tutorials, UI templates, and web development resources.
+Start learning today and take your skills to the next level.
+</p>
+
+<a href="#" class="button">Get Started</a>
+
+</div>
+
+<div class="features">
+
+<div class="card">
+<h3>📚 Learn</h3>
+<p>Access premium learning materials.</p>
+</div>
+
+<div class="card">
+<h3>🎨 Design</h3>
+<p>Create beautiful websites and apps.</p>
+</div>
+
+<div class="card">
+<h3>💼 Grow</h3>
+<p>Build projects and improve your portfolio.</p>
+</div>
+
+</div>
+
+<div class="footer">
+
+<p>© 2026 BrightTech. All Rights Reserved.</p>
+
+<p>
+Need help?
+<a href="#">Contact Support</a>
+</p>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,175 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#eef5ff;
+color:#333;
+}
+
+header{
+background:#2563eb;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+}
+
+nav{
+display:flex;
+gap:25px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ffd700;
+}
+
+.menu-btn{
+display:none;
+font-size:30px;
+cursor:pointer;
+}
+
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+align-items:center;
+padding:70px 8%;
+gap:50px;
+}
+
+.content h1{
+font-size:48px;
+color:#1e3a8a;
+margin-bottom:20px;
+}
+
+.content p{
+font-size:18px;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+button{
+padding:15px 35px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+}
+
+button:hover{
+background:#1d4ed8;
+transform:translateY(-4px);
+}
+
+.image img{
+width:100%;
+border-radius:20px;
+box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+padding:60px 8%;
+}
+
+.card{
+background:white;
+padding:35px;
+text-align:center;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+background:#2563eb;
+color:white;
+}
+
+footer{
+background:#1e3a8a;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* Tablet */
+
+@media(max-width:900px){
+
+.hero{
+grid-template-columns:1fr;
+text-align:center;
+}
+
+.features{
+grid-template-columns:1fr 1fr;
+}
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.menu-btn{
+display:block;
+}
+
+nav{
+display:none;
+position:absolute;
+top:80px;
+left:0;
+width:100%;
+background:#2563eb;
+flex-direction:column;
+text-align:center;
+padding:20px 0;
+}
+
+nav.show{
+display:flex;
+}
+
+.features{
+grid-template-columns:1fr;
+}
+
+.content h1{
+font-size:34px;
+}
+
+.content p{
+font-size:16px;
+}
+
+}

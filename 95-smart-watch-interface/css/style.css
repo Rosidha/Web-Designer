@@ -1,0 +1,93 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#e5e7eb;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.watch{
+width:340px;
+height:520px;
+background:#111827;
+border-radius:45px;
+padding:18px;
+box-shadow:0 20px 40px rgba(0,0,0,.3);
+}
+
+.screen{
+height:100%;
+background:linear-gradient(135deg,#0f172a,#2563eb);
+border-radius:35px;
+padding:20px;
+color:white;
+display:flex;
+flex-direction:column;
+}
+
+.top{
+display:flex;
+justify-content:space-between;
+font-size:18px;
+font-weight:600;
+}
+
+#date{
+margin:15px 0;
+color:#d1d5db;
+}
+
+.stats{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-top:10px;
+}
+
+.card{
+background:rgba(255,255,255,.12);
+padding:20px;
+border-radius:18px;
+text-align:center;
+}
+
+.card h3{
+margin:10px 0;
+}
+
+.apps{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+margin:25px 0;
+}
+
+.apps button{
+height:60px;
+border:none;
+border-radius:18px;
+background:white;
+font-size:24px;
+cursor:pointer;
+transition:.3s;
+}
+
+.apps button:hover{
+transform:scale(1.08);
+}
+
+.notification{
+margin-top:auto;
+background:rgba(255,255,255,.15);
+padding:15px;
+border-radius:15px;
+text-align:center;
+font-size:14px;
+}
